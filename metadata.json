@@ -1,0 +1,6 @@
+{
+  "name": "Hoja de Verificación — Control de Calidad",
+  "description": "Recreación web responsiva en HTML y Tailwind CSS de una hoja de verificación de control de calidad y registro de defectos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
